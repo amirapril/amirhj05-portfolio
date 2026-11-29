@@ -27,12 +27,12 @@ export const projects = [
     image: "/projects/admin-dash.png",
   },
   {
-    title: "Landing Page — Design Studio",
+    title: "Landing Page — Glow Clinic",
     description:
       "A marketing landing page with smooth scrolling, testimonial cards and an email signup section. A study in typography, spacing and conversion-friendly layout.",
     tech: ["HTML", "CSS", "JavaScript", "Bootstrap"],
-    live: "#",
-    github: "#",
-    image: "/projects/landing.svg",
+    live: "https://landing-page-amir.netlify.app/",
+    github: "https://github.com/amirapril/Landing-Page",
+    image: "/porjects/Landing-Page.png",
   },
 ];
