@@ -33,6 +33,6 @@ export const projects = [
     tech: ["HTML", "CSS", "JavaScript", "Bootstrap"],
     live: "https://landing-page-amir.netlify.app/",
     github: "https://github.com/amirapril/Landing-Page",
-    image: "//projects/Landing-page.png",
+    image: "/projects/Landing-page.png",
   },
 ];
