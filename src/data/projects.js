@@ -9,13 +9,13 @@ export const projects = [
     image: "/projects/ecommerce.svg",
   },
   {
-    title: "Weather Dashboard",
+    title: "Movie Search App",
     description:
-      "A minimal weather app that fetches live data from a public REST API, handles loading and error states, and presents forecasts in a clean, readable UI.",
+      "A simple movie search app built with React.js + Bootstrap (dark theme). Search movies by name (press Enter or click Search)",
     tech: ["JavaScript", "REST API", "CSS", "HTML"],
-    live: "#",
-    github: "#",
-    image: "/projects/weather.svg",
+    live: "https://movie-search-app-10.netlify.app/",
+    github: "https://github.com/amirapril/Movie-Search-App",
+    image: "/projects/Movie-Search-App.jpg",
   },
   {
     title: "Task Manager App",
