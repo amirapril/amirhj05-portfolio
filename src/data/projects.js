@@ -1,12 +1,12 @@
 export const projects = [
   {
-    title: "E-Commerce Storefront",
+    title: "Garmaza shop",
     description:
-      "A responsive online shop with product grid, category filtering, a working cart and a clean checkout flow. Built to practice state management and mobile-first layout.",
-    tech: ["React", "Bootstrap", "JavaScript", "CSS"],
-    live: "#",
+      "Designed and developed the frontend of Garmaza Shop, an online store specializing in industrial heating elements and thermocouples.",
+    tech: [ "HTML", "JavaScript", "CSS"],
+    live: "https://garmazashop.com/",
     github: "#",
-    image: "/projects/ecommerce.svg",
+    image: "/projects/garmaza-shop.jpg",
   },
   {
     title: "Movie Search App",
