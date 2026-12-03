@@ -5,7 +5,7 @@ export const projects = [
       "Designed and developed the frontend of Garmaza Shop, an online store specializing in industrial heating elements and thermocouples.",
     tech: [ "HTML", "JavaScript", "CSS"],
     live: "https://garmazashop.com/",
-    github: "#",
+    
     image: "/projects/garmaza-shop.jpg",
   },
   {
